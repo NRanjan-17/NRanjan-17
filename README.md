@@ -14,38 +14,40 @@
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
 CS (AI & ML) student who loves building polished apps and digging into how Android works under the hood.
 
-- 📱 **iOS developer**: Swift and SwiftUI. My app **Elementum** is live on the App Store
-- ⚙️ **Android ROM & kernel developer**: keeping the Redmi Note 4/4X (**mido**) alive with [**mido-nxt**](https://github.com/mido-nxt)
-- 🎯 **Currently building**: **Sapient Studio** (on-device LLMs on iPhone) and **Annex** (screen extending for Mac and Windows)
-- 🌱 **Learning**: DSA and advanced Swift
-- 💬 **Ask me about**: iOS development, Android ROMs and kernels
+- **iOS developer:** Swift and SwiftUI. My app **Elementum** is live on the App Store.
+- **Android ROM & kernel developer:** keeping the Redmi Note 4/4X (**mido**) alive with [**mido-nxt**](https://github.com/mido-nxt).
+- **Currently building:** **Sapient Studio** (on-device LLMs on iPhone) and **Annex** (screen extending for Mac and Windows).
+- **Learning:** DSA and advanced Swift.
+- **Ask me about:** iOS development, Android ROMs and kernels.
 
 ---
 
-### 🛠 Tech Stack
+### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=swift,rust,c,java,python,androidstudio,supabase,mysql,linux,git,github,figma" />
+  <img src="https://skillicons.dev/icons?i=swift,rust,java,python,supabase,mysql,linux,git,github,figma" />
+  <br/>
+  <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI" />
 </p>
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 | Project | What it is | Built with |
 |---|---|---|
-| 📱 **[Elementum](https://github.com/NRanjan-17/Elementum.git)** | Your pocket lab for visualizing elements, bonds, and groups. Live on the App Store. 🧪 | Swift, SwiftUI |
-| 🧠 **[Sapient Studio](https://github.com/NRanjan-17/SapientStudio)** | On-device LLM app for iPhone and iPad, powered by SAPIENT, a Rust inference engine. Private and fully offline. ⚡ | Swift, Rust |
-| 🖥️ **[Annex](https://github.com/NRanjan-17/Annex)** | Turn a Mac or Windows PC into an extra display. Mirror or extend over LAN or USB. 🔌 | Swift, C# |
-| ⚙️ **[mido-nxt](https://github.com/mido-nxt)** | ROM and kernel development for the Xiaomi Redmi Note 4/4X, keeping it alive on modern Android. 🔧 | C, Linux kernel |
+| **[Elementum](https://github.com/NRanjan-17/Elementum.git)** | Your pocket lab for visualizing elements, bonds, and groups. Live on the App Store. | Swift, SwiftUI |
+| **[Sapient Studio](https://github.com/NRanjan-17/SapientStudio)** | On-device LLM app for iPhone and iPad, powered by SAPIENT, a Rust inference engine. Private and fully offline. | Swift, Rust |
+| **[Annex](https://github.com/NRanjan-17/Annex)** | Turn a Mac or Windows PC into an extra display. Mirror or extend over LAN or USB. | Swift, C# |
+| **[mido-nxt](https://github.com/mido-nxt)** | ROM and kernel development for the Xiaomi Redmi Note 4/4X, keeping it alive on modern Android. | C, Linux kernel |
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img src="https://github-readme.nranjan-17.in/api?username=NRanjan-17&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&card_width=495" width="48%" alt="GitHub Stats" />
@@ -55,6 +57,5 @@ CS (AI & ML) student who loves building polished apps and digging into how Andro
 ---
 
 <p align="center">
-  Open to iOS roles and open-source collaboration. Reach out at
-  <a href="mailto:nalinishranjan05@gmail.com">nalinishranjan05@gmail.com</a> 🚀
+  Reach me at <a href="mailto:nalinishranjan05@gmail.com">nalinishranjan05@gmail.com</a> or on <a href="https://linkedin.com/in/nranjan17">LinkedIn</a>.
 </p>
