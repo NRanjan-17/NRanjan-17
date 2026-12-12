@@ -1,50 +1,47 @@
-<!-- Typing Animation Title -->
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&center=true&vCenter=true&multiline=true&width=800&height=80&lines=Hi+I'm+Nalinish+Ranjan;Application+Developer+%7C+Open+Source+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&center=true&vCenter=true&multiline=true&width=800&height=80&lines=Hi+I'm+Nalinish+Ranjan;iOS+Developer+%7C+Android+ROM+%26+Kernel+Tinkerer" alt="Typing SVG" />
 </h1>
 
 <p align="center">
-  <a href="https://linkedin.com/in/nranjan17"><img src="https://img.shields.io/badge/LinkedIn-nranjan17-blue?style=flat&logo=linkedin" /></a>
-  <a href="mailto:nalinishranjan05@gmail.com"><img src="https://img.shields.io/badge/Email-nalinishranjan05@gmail.com-red?style=flat&logo=gmail" /></a>
-  <img src="https://hits.sh/github.com/NRanjan-17.svg?style=flat-square&label=profile%20views&color=blue" alt="profile views" />
+  <a href="https://linkedin.com/in/nranjan17"><img src="https://img.shields.io/badge/LinkedIn-nranjan17-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:nalinishranjan05@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://hits.sh/github.com/NRanjan-17.svg?style=for-the-badge&label=profile%20views&color=blue" alt="profile views" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=700&lines=%F0%9F%8F%86+Swift+Student+Challenge+2025+Winner;One+of+350+winners+worldwide" alt="Swift Student Challenge 2025 Winner" />
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-I'm a Computer Science (AI & ML) student, who loves building polished apps and digging into how Android works under the hood.
+CS (AI & ML) student who loves building polished apps and digging into how Android works under the hood.
 
-- 📱 **iOS developer**: I build with Swift and SwiftUI, and my app **Elementum** is live on the App Store
-- 🏆 **Swift Student Challenge 2025 winner**: one of 350 winners worldwide
-- ⚙️ **Android ROM & kernel developer**: currently working on the Redmi Note 4/4X (**mido**) with [**mido-nxt**](https://github.com/mido-nxt)
-- 🎯 **Currently building**: **DhanurVeda**, an archery posture training app powered by Apple's Vision framework
+- 📱 **iOS developer**: Swift and SwiftUI. My app **Elementum** is live on the App Store
+- ⚙️ **Android ROM & kernel developer**: keeping the Redmi Note 4/4X (**mido**) alive with [**mido-nxt**](https://github.com/mido-nxt)
+- 🎯 **Currently building**: **Sapient Studio** (on-device LLMs on iPhone) and **Annex** (screen extending for Mac and Windows)
 - 🌱 **Learning**: DSA and advanced Swift
 - 💬 **Ask me about**: iOS development, Android ROMs and kernels
-
----
-
-### 🏆 Highlight Achievement
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=700&lines=Swift+Student+Challenge+2025+Winner+%F0%9F%8F%86" alt="Typing animation showing Swift Student Challenge 2025 Winner" />
-</p>
 
 ---
 
 ### 🛠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=swift,supabase,androidstudio,java,python,git,github,mysql,linux,figma" />
+  <img src="https://skillicons.dev/icons?i=swift,rust,c,java,python,androidstudio,supabase,mysql,linux,git,github,figma" />
 </p>
 
 ---
 
 ### 🚀 Featured Projects
 
-- 📱 **[Elementum](https://github.com/NRanjan-17/Elementum.git)** : Your pocket lab for visualizing elements, bonds, and groups — swift, smart, and student-friendly. 🧪✨
-- ⚙️ **[mido-nxt](https://github.com/mido-nxt)** : Android ROM and kernel development for the Xiaomi Redmi 4 (mido), keeping the device alive on modern Android. 🔧📱
-- 🤖 **[IRIS](https://github.com/NRanjan-17/IRIS)** : An AI-powered healthcare chatbot built on the open-source model for smart, reliable medical assistance. 🤖🩺
+| Project | What it is | Built with |
+|---|---|---|
+| 📱 **[Elementum](https://github.com/NRanjan-17/Elementum.git)** | Your pocket lab for visualizing elements, bonds, and groups. Live on the App Store. 🧪 | Swift, SwiftUI |
+| 🧠 **[Sapient Studio](https://github.com/NRanjan-17/SapientStudio)** | On-device LLM app for iPhone and iPad, powered by SAPIENT, a Rust inference engine. Private and fully offline. ⚡ | Swift, Rust |
+| 🖥️ **[Annex](https://github.com/NRanjan-17/Annex)** | Turn a Mac or Windows PC into an extra display. Mirror or extend over LAN or USB. 🔌 | Swift, C# |
+| ⚙️ **[mido-nxt](https://github.com/mido-nxt)** | ROM and kernel development for the Xiaomi Redmi Note 4/4X, keeping it alive on modern Android. 🔧 | C, Linux kernel |
 
 ---
 
@@ -57,9 +54,7 @@ I'm a Computer Science (AI & ML) student, who loves building polished apps and d
 
 ---
 
-### 📫 Connect With Me
-
 <p align="center">
-  <a href="https://linkedin.com/in/nranjan17"><img src="https://img.shields.io/badge/LinkedIn-nranjan17-blue?style=for-the-badge&logo=linkedin" /></a>
-  <a href="mailto:nalinishranjan05@gmail.com"><img src="https://img.shields.io/badge/Gmail-nalinishranjan05@gmail.com-red?style=for-the-badge&logo=gmail" /></a>
+  Open to iOS roles and open-source collaboration. Reach out at
+  <a href="mailto:nalinishranjan05@gmail.com">nalinishranjan05@gmail.com</a> 🚀
 </p>
