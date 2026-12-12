@@ -64,6 +64,9 @@ CS (AI & ML) student who loves building polished apps and digging into how Andro
 
 ---
 
+### Connect With Me
+
 <p align="center">
-  Reach me at <a href="mailto:nalinishranjan05@gmail.com">nalinishranjan05@gmail.com</a> or on <a href="https://linkedin.com/in/nranjan17">LinkedIn</a>.
+  <a href="https://linkedin.com/in/nranjan17"><img src="https://img.shields.io/badge/LinkedIn-nranjan17-blue?style=for-the-badge&logo=linkedin" /></a>
+  <a href="mailto:nalinishranjan05@gmail.com"><img src="https://img.shields.io/badge/Gmail-nalinishranjan05@gmail.com-red?style=for-the-badge&logo=gmail" /></a>
 </p>
