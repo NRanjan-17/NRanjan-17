@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="193" height="28" viewBox="0 0 193 28" role="img" aria-labelledby="title">
+<title id="title">LinkedIn</title>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .icon { transform-box: fill-box; transform-origin: center; animation: arrive 250ms cubic-bezier(.23,1,.32,1) 300ms backwards; }
+  @keyframes arrive { from { transform: translateY(4px) scale(.9); opacity: .6 } to { transform: none; opacity: 1 } }
+}
+</style>
+<path fill="#191E28" d="M0 0h193v28H0z"/>
+<path fill="#252C39" d="M144.25 0H192v28h-47.75z"/>
+<g transform="translate(10 7)"><g class="icon"><rect width="14" height="14" rx="1.4" fill="#a0b9e4"/><path fill="#191E28" d="M2.2 5.3h2v6.5h-2zM5.8 5.3h2v.9C9 4.5 12 4.6 12 8v3.8h-2V8.3c0-1.8-2.2-1.7-2.2.1v3.4h-2z"/><circle cx="3.2" cy="3.2" r="1.15" fill="#191E28"/></g></g>
+<text x="80" y="17.5" fill="#fff" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" text-anchor="middle" textLength="66" lengthAdjust="spacing">LINKEDIN</text>
+<path d="M164 18l9-9m-8 0h8v8" stroke="#DEDAD3" stroke-width="1.35" fill="none"/>
+</svg>
