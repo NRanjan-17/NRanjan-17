@@ -1,11 +1,12 @@
 """Render the profile from public data. Run from the repository root."""
 from html import escape
 import math
+from urllib.error import URLError
 from pathlib import Path
 import random
 import xml.etree.ElementTree as ET
 
-from stats import fetch
+from stats import fetch, profile_views
 
 BG, BLUE, CREAM, ORANGE, RED = '#10131B', '#8096CF', '#DEDAD3', '#D3A578', '#C8786C'
 CELL = 10.2
@@ -47,7 +48,7 @@ def render(data, mobile):
     art = 'translate(84 26) scale(1.075)' if mobile else 'translate(25 122)'
     info = 'translate(24 409) scale(1.07)' if mobile else 'translate(506 10)'
     markup = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" data-views="{data["views"]}" viewBox="0 0 {width} {height}">',
         '<title>Nalinish Ranjan · NRanjan-17</title>',
         f'<rect width="100%" height="100%" rx="14" fill="{BG}"/>',
         '<g font-family="Consolas,DejaVu Sans Mono,monospace" font-size="17">',
@@ -94,13 +95,19 @@ def render(data, mobile):
     field(22, 'Stars', counts['stars'], left=396)
     field(23, 'Commits (12 mo)', counts['commits'], right=295)
     field(23, 'Followers', counts['followers'], left=322)
-    field(24, 'Contributions (12 mo)', counts['contributions'])
+    field(24, 'Contribs (12 mo)', counts['contributions'], right=295)
+    field(24, 'Profile views', counts['views'], left=322)
     markup.append('</g></g></svg>')
     return '\n'.join(markup) + '\n'
 
 
 def main():
     data = fetch()
+    try:
+        data['views'] = profile_views()
+    except (URLError, OSError, ValueError, KeyError, TypeError):
+        print("::warning::Hits.sh unavailable. Keeping the previous view total.")
+        data['views'] = int(ET.parse('assets/profile.svg').getroot().attrib['data-views'])
     files = {Path('assets/profile.svg'): render(data, False),
              Path('assets/mobile.svg'): render(data, True)}
     for svg in files.values():

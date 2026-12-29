@@ -47,3 +47,12 @@ def fetch():
                 contributed=user["repositoriesContributedTo"]["totalCount"],
                 commits=activity["totalCommitContributions"],
                 contributions=activity["contributionCalendar"]["totalContributions"])
+
+
+def profile_views():
+    # The statistics API reads the existing total without counting the workflow as a visit.
+    with urlopen("https://hits.sh/api/urns/github.com/NRanjan-17", timeout=15) as response:
+        total = json.load(response)["total"]
+    if type(total) is not int or total < 0:
+        raise ValueError("Invalid view count")
+    return total
