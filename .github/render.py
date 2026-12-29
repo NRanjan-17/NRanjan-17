@@ -87,7 +87,7 @@ def render(data, mobile):
     field(16, 'Email', 'nalinishranjan05@gmail.com')
     field(17, 'LinkedIn', 'in/nranjan17')
     field(18, 'Discord', 'hyperpower_17')
-    field(19, 'X', '@ranjan_nalinish')
+    field(19, 'X', '@hyperpower_17')
     header(21, '- GitHub Stats')
     counts = {key: f'{value:,}' for key, value in data.items()}
     field(22, 'Repos', counts['repos'], right=162)
